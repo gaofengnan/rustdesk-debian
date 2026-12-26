@@ -1,10 +1,10 @@
 Source: rustdesk
 Section: net
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://rustdesk.com
 Package: rustdesk
-Version: rustdesk_VERSION-BUILD_VERSION~griffo
+Version: rustdesk_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: RUSTDESK_DEPENDS
 Recommends: libayatana-appindicator3-1 | libappindicator3-1, libegl1, libgles2, x11-xserver-utils, xdg-utils

@@ -1,8 +1,10 @@
-# RustDesk for Debian (deb.griffo.io)
+# RustDesk for Debian (deb.gaofn.xyz)
+
+> Fork of [dariogriffo/rustdesk-debian](https://github.com/dariogriffo/rustdesk-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
 
 This repository contains build scripts to produce the _unofficial_ Debian and
 Ubuntu packages (.deb) for [RustDesk](https://github.com/rustdesk/rustdesk/)
-hosted at [deb.griffo.io](https://deb.griffo.io)
+hosted at [deb.gaofn.xyz](https://deb.gaofn.xyz)
 
 This is the RustDesk **client** (the desktop app). The self-hosted ID/relay
 server, [rustdesk-server](https://github.com/rustdesk/rustdesk-server), is a
@@ -29,9 +31,9 @@ armhf package; there are no i386 or armel builds upstream either.
 ## What the package contains
 
 One package per architecture is built and shared by every suite
-(`rustdesk_<version>-<build>~griffo_<arch>.deb`). It repackages upstream's
+(`rustdesk_<version>-<build>~gaofn_<arch>.deb`). It repackages upstream's
 own Flutter `.deb` and keeps its package name and file layout, so it upgrades
-an existing install of upstream's `.deb` in place (`<ver>-1~griffo` sorts
+an existing install of upstream's `.deb` in place (`<ver>-1~gaofn` sorts
 above upstream's `<ver>`):
 
 - `/usr/share/rustdesk`: the app, its Flutter libraries and assets
@@ -120,4 +122,4 @@ release tag, plus the `hbb_common` submodule and the pinned `libdrmtap`
 commit its release build uses. `debian/copyright` lists the bundled
 third-party code.
 
-Packaging: https://github.com/dariogriffo/rustdesk-debian
+Packaging: https://github.com/gaofengnan/rustdesk-debian
